@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-group-admin"
+version = "0.1.0"
+description = "群管理与安全边界：踢人/禁言/解禁/公告/撤回命令解析与权限校验的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_group_admin"]
